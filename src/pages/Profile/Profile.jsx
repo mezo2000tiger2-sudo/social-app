@@ -11,7 +11,7 @@ import {Button} from "@heroui/react";
 
 
 export default function Profile() {
-  const {userData , userPhoto, setuserPhoto} = useContext(AuthContext)
+  const {userData , userPhoto, setuserPhoto ,getUserData} = useContext(AuthContext)
   const [userPosts, setuserPosts] = useState(null)
   const navigate = useNavigate()
 
@@ -32,7 +32,7 @@ export default function Profile() {
     const reps = await UploadUserPhotoAPI(formData)
     console.log(reps);
     if(reps.message === 'success'){
-      window.location.reload();
+      getUserData()
 
     }
   }

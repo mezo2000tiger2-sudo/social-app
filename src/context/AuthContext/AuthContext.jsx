@@ -36,7 +36,7 @@ export function AuthContextProvider({ children }) {
 
    
 
-    return <AuthContext.Provider value={{userToken , setuserToken , userEmail , setuserEmail , userData, setuserData , userPhoto, setuserPhoto}}>
+    return <AuthContext.Provider value={{userToken , setuserToken , userEmail , setuserEmail , userData, setuserData , userPhoto, setuserPhoto , getUserData}}>
         {children}
     </AuthContext.Provider>
 }
