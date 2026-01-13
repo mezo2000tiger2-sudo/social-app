@@ -48,8 +48,8 @@ export default function Profile() {
   return (
     <div className="bg-linear-to-r from-pink-500 via-purple-500 to-indigo-500  font-sans min-h-screen w-full gap-6 pt-50   flex-column justify-center items-center">
       {userPosts?.length > 0 ? <div className="card w-2/3 mx-auto rounded-xl bg-white flex flex-col   shadow-xl pb-6 mb-10 hover:shadow">
-  <div className='relative inline-block mx-auto -mt-20'>
-  <img className="w-32 rounded-full border-8 border-white" src={userPhoto} alt="" />
+  <div className='relative inline-block mx-auto -mt-20 '>
+  <img className="w-32 h-32 bg-center bg-cover rounded-full border-8 border-white" src={userPhoto} alt="" />
   <input className='hidden' onChange={handlePhoto} id='UPhoto' type="file" />
   <label  htmlFor="UPhoto">
 
