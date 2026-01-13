@@ -44,9 +44,9 @@ export default function RePassword() {
     <>
     <div className=" z-50 fixed inset-0 bg-linear-to-r from-pink-500 via-purple-500 to-indigo-500 min-h-screen px-6 flex items-center justify-center">
 
-      <form onSubmit={handleSubmit(rePasswordFunc)} className='relative z-50 px-4'>
-  <div className="bg-white p-8 relative z-50 rounded-lg shadow-lg w-md">
-    <h1 className="text-2xl font-bold text-indigo-500 mb-6 text-center">Regestier now</h1>
+      <form onSubmit={handleSubmit(rePasswordFunc)} className='relative z-50 '>
+  <div className="bg-white p-8 relative z-50 rounded-lg shadow-lg  sm:w-md mx-2">
+    <h1 className="text-2xl font-bold text-indigo-500 mb-6 text-center">New Password</h1>
     
     
     <div className="mb-4">
